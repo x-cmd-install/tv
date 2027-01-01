@@ -30,8 +30,8 @@ x install tv
 
 评分最低的几项:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -57,12 +57,12 @@ x install tv
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 0 | 0 | 3 | 1 | 0 | 0 |
-| last720d | 2025-01-10 | 4 | 10 | 12 | 2 | 6 | 88 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 3 | 1 | 0 | 0 |
+| last720d | 2025-01-11 | 4 | 10 | 12 | 2 | 6 | 88 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ tv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:29:00Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:59:39Z._
